@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """
-League Odds Scanner - Pinnacle, Codere, and Luckia
-Scrapes entire leagues and displays moneyline odds from Pinnacle, Codere, and Luckia
+League Odds Scanner - Pinnacle, Codere, Luckia, and Betfair
+Scrapes entire leagues and displays moneyline odds from multiple bookmakers
 """
 
 from pinnacle_api import PinnacleAPI
 from codere_api import CodereAPI
 from luckia_api import LuckiaAPI
+from betfair_api import BetfairAPI
 import re
 from typing import Dict, List
 from selenium.webdriver.common.by import By
@@ -17,20 +18,22 @@ from bs4 import BeautifulSoup
 import time
 
 class LeagueScanner:
-    """Scans entire leagues and displays odds from Pinnacle, Codere, and Luckia"""
+    """Scans entire leagues and displays odds from Pinnacle, Codere, Luckia, and Betfair"""
     
     def __init__(self):
         self.pinnacle_api = PinnacleAPI()
         self.codere_api = CodereAPI()
         self.luckia_api = LuckiaAPI()
+        self.betfair_api = BetfairAPI()
         # League URLs
         self.pinnacle_league_url = "https://www.pinnacle.com/es/soccer/mexico-liga-mx/matchups/#all"
         self.codere_league_url = "https://apuestas.codere.mx/es_MX/t/45349/Liga-MX"
         self.luckia_league_url = "https://www.luckia.mx/apuestas/futbol/liga-mx/55473/?date=sve"
+        self.betfair_league_url = "https://www.betfair.com/exchange/plus/es/fútbol/méxico-liga-mx-apuestas-5627174"
     
     def scan_league(self):
-        """Scan an entire league and display odds from Luckia."""
-        print(f"\n=== Scanning Liga MX League (Luckia) ===")
+        """Scan an entire league and display odds from Betfair."""
+        print(f"\n=== Scanning Liga MX League (Betfair) ===")
         
         # Scan Pinnacle (COMMENTED OUT)
         # print("\n--- PINNACLE ---")
@@ -44,11 +47,17 @@ class LeagueScanner:
         # codere_matches = self._get_codere_league_matches(self.codere_league_url)
         # self._display_league_odds(codere_matches, "CODERE")
         
-        # Scan Luckia
-        print("\n--- LUCKIA ---")
-        print("Loading Luckia league page...")
-        luckia_matches = self._get_luckia_league_matches(self.luckia_league_url)
-        self._display_league_odds(luckia_matches, "LUCKIA")
+        # Scan Luckia (COMMENTED OUT)
+        # print("\n--- LUCKIA ---")
+        # print("Loading Luckia league page...")
+        # luckia_matches = self._get_luckia_league_matches(self.luckia_league_url)
+        # self._display_league_odds(luckia_matches, "LUCKIA")
+        
+        # Scan Betfair
+        print("\n--- BETFAIR ---")
+        print("Loading Betfair league page...")
+        betfair_matches = self._get_betfair_league_matches(self.betfair_league_url)
+        self._display_league_odds(betfair_matches, "BETFAIR")
     
     def _get_pinnacle_league_matches(self, url: str) -> List[Dict]:
         """Get all matches from Pinnacle league page."""
@@ -156,6 +165,10 @@ class LeagueScanner:
         """Get all matches from Luckia league page."""
         return self.luckia_api.get_league_matches(url)
     
+    def _get_betfair_league_matches(self, url: str) -> List[Dict]:
+        """Get all matches from Betfair league page."""
+        return self.betfair_api.get_league_matches(url)
+    
     def _display_league_odds(self, matches: List[Dict], source_name: str):
         print(f"\n{'='*80}")
         print(f"{source_name.upper()} ODDS")
@@ -186,11 +199,11 @@ class LeagueScanner:
                     print(f"   Odds: {', '.join(odds)}")
     
     def run(self):
-        print("=== Luckia League Odds Scanner ===")
-        print("Display moneyline odds for Liga MX from Luckia (American to Decimal conversion)\n")
+        print("=== Betfair League Odds Scanner ===")
+        print("Display moneyline odds for Liga MX from Betfair\n")
         while True:
             print("\nOptions:")
-            print("1. Scan Liga MX (Luckia)")
+            print("1. Scan Liga MX (Betfair)")
             print("2. Exit")
             choice = input("\nEnter your choice (1-2): ").strip()
             if choice == "1":
