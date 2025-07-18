@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 """
-League Odds Scanner - Pinnacle, Codere, Luckia, and Betfair
-Scrapes entire leagues and displays moneyline odds from multiple bookmakers
+League Odds Scanner - Compare odds across multiple bookmakers
+Scrapes league matches from various bookmakers and compares moneyline odds
 """
 
 from pinnacle_api import PinnacleAPI
 from codere_api import CodereAPI
 from luckia_api import LuckiaAPI
 from betfair_api import BetfairAPI
+from caliente_api import CalienteAPI
+from novibet_api import NovibetAPI
 import re
-from typing import Dict, List
+from typing import Dict, List, Tuple
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
@@ -18,46 +20,64 @@ from bs4 import BeautifulSoup
 import time
 
 class LeagueScanner:
-    """Scans entire leagues and displays odds from Pinnacle, Codere, Luckia, and Betfair"""
+    """Scans and compares odds across multiple bookmakers for league matches"""
     
     def __init__(self):
+        # Initialize API instances
         self.pinnacle_api = PinnacleAPI()
         self.codere_api = CodereAPI()
         self.luckia_api = LuckiaAPI()
         self.betfair_api = BetfairAPI()
-        # League URLs
-        self.pinnacle_league_url = "https://www.pinnacle.com/es/soccer/mexico-liga-mx/matchups/#all"
-        self.codere_league_url = "https://apuestas.codere.mx/es_MX/t/45349/Liga-MX"
-        self.luckia_league_url = "https://www.luckia.mx/apuestas/futbol/liga-mx/55473/?date=sve"
-        self.betfair_league_url = "https://www.betfair.com/exchange/plus/es/fútbol/méxico-liga-mx-apuestas-5627174"
+        self.caliente_api = CalienteAPI()
+        self.novibet_api = NovibetAPI()
+        
+        # Define league URLs for each bookmaker
+        self.leagues = {
+            "pinnacle": "https://www.pinnacle.com/es/soccer/mexico-liga-mx/matchups/#all",
+            "codere": "https://apuestas.codere.mx/es_MX/t/45349/Liga-MX",
+            "luckia": "https://www.luckia.mx/apuestas/futbol/liga-mx/55473/?date=sve",
+            "betfair": "https://www.betfair.com/exchange/plus/es/fútbol/méxico-liga-mx-apuestas-5627174",
+            "caliente": "https://sports.caliente.mx/es_MX/Apuestas-Futbol-Mexico",
+            "novibet": "https://www.novibet.mx/apuestas-deportivas/football-mexico/4561745/liga-mx/liga-mx/6430933"
+        }
     
     def scan_league(self):
-        """Scan an entire league and display odds from Betfair."""
-        print(f"\n=== Scanning Liga MX League (Betfair) ===")
+        """Scan and display odds for Liga MX from all bookmakers."""
+        print("\n=== Scanning Liga MX League (Novibet) ===\n")
         
-        # Scan Pinnacle (COMMENTED OUT)
+        # Comment out other bookmakers to focus on Novibet
         # print("\n--- PINNACLE ---")
         # print("Loading Pinnacle league page...")
-        # pinnacle_matches = self._get_pinnacle_league_matches(self.pinnacle_league_url)
+        # pinnacle_matches = self._get_pinnacle_league_matches(self.leagues["pinnacle"])
         # self._display_league_odds(pinnacle_matches, "PINNACLE")
         
-        # Scan Codere (COMMENTED OUT)
         # print("\n--- CODERE ---")
         # print("Loading Codere league page...")
-        # codere_matches = self._get_codere_league_matches(self.codere_league_url)
+        # codere_matches = self._get_codere_league_matches(self.leagues["codere"])
         # self._display_league_odds(codere_matches, "CODERE")
         
-        # Scan Luckia (COMMENTED OUT)
         # print("\n--- LUCKIA ---")
         # print("Loading Luckia league page...")
-        # luckia_matches = self._get_luckia_league_matches(self.luckia_league_url)
+        # luckia_matches = self._get_luckia_league_matches(self.leagues["luckia"])
         # self._display_league_odds(luckia_matches, "LUCKIA")
         
-        # Scan Betfair
-        print("\n--- BETFAIR ---")
-        print("Loading Betfair league page...")
-        betfair_matches = self._get_betfair_league_matches(self.betfair_league_url)
-        self._display_league_odds(betfair_matches, "BETFAIR")
+        # print("\n--- BETFAIR ---")
+        # print("Loading Betfair league page...")
+        # betfair_matches = self._get_betfair_league_matches(self.leagues["betfair"])
+        # self._display_league_odds(betfair_matches, "BETFAIR")
+        
+        # print("\n--- CALIENTE ---")
+        # print("Loading Caliente league page...")
+        # caliente_matches = self._get_caliente_league_matches(self.leagues["caliente"])
+        # self._display_league_odds(caliente_matches, "CALIENTE")
+        
+        print("\n--- NOVIBET ---")
+        print("Loading Novibet league page...")
+        novibet_matches = self._get_novibet_league_matches(self.leagues["novibet"])
+        self._display_league_odds(novibet_matches, "NOVIBET")
+        
+        # Compare odds across bookmakers (when multiple are enabled)
+        # self._compare_league_odds(pinnacle_matches, codere_matches, luckia_matches, betfair_matches, caliente_matches, novibet_matches)
     
     def _get_pinnacle_league_matches(self, url: str) -> List[Dict]:
         """Get all matches from Pinnacle league page."""
@@ -169,6 +189,14 @@ class LeagueScanner:
         """Get all matches from Betfair league page."""
         return self.betfair_api.get_league_matches(url)
     
+    def _get_caliente_league_matches(self, url: str) -> List[Dict]:
+        """Get matches from Caliente league page."""
+        return self.caliente_api.get_league_matches(url)
+    
+    def _get_novibet_league_matches(self, url: str) -> List[Dict]:
+        """Get matches from Novibet league page."""
+        return self.novibet_api.get_league_matches(url)
+    
     def _display_league_odds(self, matches: List[Dict], source_name: str):
         print(f"\n{'='*80}")
         print(f"{source_name.upper()} ODDS")
@@ -179,7 +207,7 @@ class LeagueScanner:
         for match in matches:
             print(f"\n🏆 {match['teams']}")
             
-            # Handle Luckia format (show only decimal odds)
+            # Handle Luckia and Novibet format (show only decimal odds)
             if 'decimal_odds' in match:
                 decimal_odds = match['decimal_odds']
                 if len(decimal_odds) >= 3:
@@ -188,7 +216,7 @@ class LeagueScanner:
                     print(f"   Away: {decimal_odds[2]}")
                 else:
                     print(f"   Odds: {', '.join(map(str, decimal_odds))}")
-            # Handle other formats (Pinnacle, Codere)
+            # Handle other formats (Pinnacle, Codere, Betfair, Caliente)
             else:
                 odds = match.get('odds', [])
                 if len(odds) >= 3:
@@ -215,8 +243,26 @@ class LeagueScanner:
                 print("Invalid choice. Please try again.")
 
 def main():
+    """Main function to run the league scanner."""
+    print("=== Novibet League Odds Scanner ===")
+    print("Display moneyline odds for Liga MX from Novibet\n")
+    
     scanner = LeagueScanner()
-    scanner.run()
+    
+    while True:
+        print("\nOptions:")
+        print("1. Scan Liga MX (Novibet)")
+        print("2. Exit")
+        
+        choice = input("\nEnter your choice (1-2): ").strip()
+        
+        if choice == "1":
+            scanner.scan_league()
+        elif choice == "2":
+            print("Goodbye!")
+            break
+        else:
+            print("Invalid choice. Please enter 1 or 2.")
 
 if __name__ == "__main__":
     main() 
