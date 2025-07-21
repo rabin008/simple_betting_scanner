@@ -116,15 +116,19 @@ class NovibetAPI:
                 
                 # Look for American odds in the marketBetItem_price spans
                 # These are the actual odds, not the eventRow_numMarkets
-                american_odds = []
+                all_american_odds = []
                 odds_elements = row.select('span.marketBetItem_price')
                 
                 for odds_elem in odds_elements:
                     odds_text = odds_elem.get_text(strip=True)
                     if odds_text.startswith('+') or odds_text.startswith('-'):
-                        american_odds.append(odds_text)
+                        all_american_odds.append(odds_text)
                 
-                print(f"Found {len(american_odds)} American odds for {team1} vs {team2}: {american_odds}")
+                # Only take the first 3 odds for moneyline market (Home, Draw, Away)
+                american_odds = all_american_odds[:3] if len(all_american_odds) >= 3 else all_american_odds
+                
+                print(f"Found {len(all_american_odds)} American odds for {team1} vs {team2}: {all_american_odds}")
+                print(f"Using first 3 for moneyline: {american_odds}")
                 
                 # Convert American odds to decimal
                 decimal_odds = []
