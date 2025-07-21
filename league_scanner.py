@@ -11,6 +11,7 @@ from betfair_api import BetfairAPI
 from caliente_api import CalienteAPI
 from novibet_api import NovibetAPI
 from playdoit_api import PlayDoitAPI
+from bet365_api import Bet365API
 import re
 from typing import Dict, List, Tuple
 from selenium.webdriver.common.by import By
@@ -32,6 +33,7 @@ class LeagueScanner:
         self.caliente_api = CalienteAPI()
         self.novibet_api = NovibetAPI()
         self.playdoit_api = PlayDoitAPI()
+        self.bet365_api = Bet365API()
         
         # Define league URLs for each bookmaker
         self.leagues = {
@@ -41,18 +43,19 @@ class LeagueScanner:
             "betfair": "https://www.betfair.com/exchange/plus/es/fútbol/méxico-liga-mx-apuestas-5627174",
             "caliente": "https://sports.caliente.mx/es_MX/Apuestas-Futbol-Mexico",
             "novibet": "https://www.novibet.mx/apuestas-deportivas/football-mexico/4561745/liga-mx/liga-mx/6430933",
-            "playdoit": "https://www.playdoit.mx/#page=championship&championshipIds=10009&periodType=0"
+            "playdoit": "https://www.playdoit.mx/#page=championship&championshipIds=10009&periodType=0",
+            "bet365": "https://www.bet365.mx/#/AC/B1/C1/D1002/E119913149/F0/G40/"
         }
     
     def scan_league(self):
         """Scan and display odds for Liga MX from all bookmakers."""
-        print("\n=== Scanning Liga MX League (All Bookmakers) ===\n")
+        print("\n=== Scanning Liga MX League (All Working Bookmakers) ===\n")
         
-        # Comment out PlayDoit due to iframe-based system
-        # print("\n--- PLAYDOIT ---")
-        # print("Loading PlayDoit league page...")
-        # playdoit_matches = self._get_playdoit_league_matches(self.leagues["playdoit"])
-        # self._display_league_odds(playdoit_matches, "PLAYDOIT")
+        # Comment out Bet365 due to sophisticated anti-scraping measures
+        # print("\n--- BET365 ---")
+        # print("Loading Bet365 league page...")
+        # bet365_matches = self._get_bet365_league_matches(self.leagues["bet365"])
+        # self._display_league_odds(bet365_matches, "BET365")
         
         print("\n--- PINNACLE ---")
         print("Loading Pinnacle league page...")
@@ -83,6 +86,12 @@ class LeagueScanner:
         print("Loading Novibet league page...")
         novibet_matches = self._get_novibet_league_matches(self.leagues["novibet"])
         self._display_league_odds(novibet_matches, "NOVIBET")
+        
+        # Comment out PlayDoit due to iframe-based system
+        # print("\n--- PLAYDOIT ---")
+        # print("Loading PlayDoit league page...")
+        # playdoit_matches = self._get_playdoit_league_matches(self.leagues["playdoit"])
+        # self._display_league_odds(playdoit_matches, "PLAYDOIT")
         
         # Compare odds across bookmakers
         self._compare_league_odds(pinnacle_matches, codere_matches, luckia_matches, betfair_matches, caliente_matches, novibet_matches)
@@ -209,6 +218,10 @@ class LeagueScanner:
         """Get matches from PlayDoit league page."""
         return self.playdoit_api.get_league_matches(url)
     
+    def _get_bet365_league_matches(self, url: str) -> List[Dict]:
+        """Get matches from Bet365 league page."""
+        return self.bet365_api.get_league_matches(url)
+    
     def _display_league_odds(self, matches: List[Dict], source_name: str):
         print(f"\n{'='*80}")
         print(f"{source_name.upper()} ODDS")
@@ -263,7 +276,7 @@ def main():
     
     while True:
         print("\nOptions:")
-        print("1. Scan Liga MX (All Bookmakers)")
+        print("1. Scan Liga MX (All Working Bookmakers)")
         print("2. Exit")
         
         choice = input("\nEnter your choice (1-2): ").strip()
