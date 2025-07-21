@@ -10,6 +10,7 @@ from luckia_api import LuckiaAPI
 from betfair_api import BetfairAPI
 from caliente_api import CalienteAPI
 from novibet_api import NovibetAPI
+from playdoit_api import PlayDoitAPI
 import re
 from typing import Dict, List, Tuple
 from selenium.webdriver.common.by import By
@@ -30,6 +31,7 @@ class LeagueScanner:
         self.betfair_api = BetfairAPI()
         self.caliente_api = CalienteAPI()
         self.novibet_api = NovibetAPI()
+        self.playdoit_api = PlayDoitAPI()
         
         # Define league URLs for each bookmaker
         self.leagues = {
@@ -38,46 +40,52 @@ class LeagueScanner:
             "luckia": "https://www.luckia.mx/apuestas/futbol/liga-mx/55473/?date=sve",
             "betfair": "https://www.betfair.com/exchange/plus/es/fútbol/méxico-liga-mx-apuestas-5627174",
             "caliente": "https://sports.caliente.mx/es_MX/Apuestas-Futbol-Mexico",
-            "novibet": "https://www.novibet.mx/apuestas-deportivas/football-mexico/4561745/liga-mx/liga-mx/6430933"
+            "novibet": "https://www.novibet.mx/apuestas-deportivas/football-mexico/4561745/liga-mx/liga-mx/6430933",
+            "playdoit": "https://www.playdoit.mx/#page=championship&championshipIds=10009&periodType=0"
         }
     
     def scan_league(self):
         """Scan and display odds for Liga MX from all bookmakers."""
-        print("\n=== Scanning Liga MX League (Novibet) ===\n")
+        print("\n=== Scanning Liga MX League (All Bookmakers) ===\n")
         
-        # Comment out other bookmakers to focus on Novibet
-        # print("\n--- PINNACLE ---")
-        # print("Loading Pinnacle league page...")
-        # pinnacle_matches = self._get_pinnacle_league_matches(self.leagues["pinnacle"])
-        # self._display_league_odds(pinnacle_matches, "PINNACLE")
+        # Comment out PlayDoit due to iframe-based system
+        # print("\n--- PLAYDOIT ---")
+        # print("Loading PlayDoit league page...")
+        # playdoit_matches = self._get_playdoit_league_matches(self.leagues["playdoit"])
+        # self._display_league_odds(playdoit_matches, "PLAYDOIT")
         
-        # print("\n--- CODERE ---")
-        # print("Loading Codere league page...")
-        # codere_matches = self._get_codere_league_matches(self.leagues["codere"])
-        # self._display_league_odds(codere_matches, "CODERE")
+        print("\n--- PINNACLE ---")
+        print("Loading Pinnacle league page...")
+        pinnacle_matches = self._get_pinnacle_league_matches(self.leagues["pinnacle"])
+        self._display_league_odds(pinnacle_matches, "PINNACLE")
         
-        # print("\n--- LUCKIA ---")
-        # print("Loading Luckia league page...")
-        # luckia_matches = self._get_luckia_league_matches(self.leagues["luckia"])
-        # self._display_league_odds(luckia_matches, "LUCKIA")
+        print("\n--- CODERE ---")
+        print("Loading Codere league page...")
+        codere_matches = self._get_codere_league_matches(self.leagues["codere"])
+        self._display_league_odds(codere_matches, "CODERE")
         
-        # print("\n--- BETFAIR ---")
-        # print("Loading Betfair league page...")
-        # betfair_matches = self._get_betfair_league_matches(self.leagues["betfair"])
-        # self._display_league_odds(betfair_matches, "BETFAIR")
+        print("\n--- LUCKIA ---")
+        print("Loading Luckia league page...")
+        luckia_matches = self._get_luckia_league_matches(self.leagues["luckia"])
+        self._display_league_odds(luckia_matches, "LUCKIA")
         
-        # print("\n--- CALIENTE ---")
-        # print("Loading Caliente league page...")
-        # caliente_matches = self._get_caliente_league_matches(self.leagues["caliente"])
-        # self._display_league_odds(caliente_matches, "CALIENTE")
+        print("\n--- BETFAIR ---")
+        print("Loading Betfair league page...")
+        betfair_matches = self._get_betfair_league_matches(self.leagues["betfair"])
+        self._display_league_odds(betfair_matches, "BETFAIR")
+        
+        print("\n--- CALIENTE ---")
+        print("Loading Caliente league page...")
+        caliente_matches = self._get_caliente_league_matches(self.leagues["caliente"])
+        self._display_league_odds(caliente_matches, "CALIENTE")
         
         print("\n--- NOVIBET ---")
         print("Loading Novibet league page...")
         novibet_matches = self._get_novibet_league_matches(self.leagues["novibet"])
         self._display_league_odds(novibet_matches, "NOVIBET")
         
-        # Compare odds across bookmakers (when multiple are enabled)
-        # self._compare_league_odds(pinnacle_matches, codere_matches, luckia_matches, betfair_matches, caliente_matches, novibet_matches)
+        # Compare odds across bookmakers
+        self._compare_league_odds(pinnacle_matches, codere_matches, luckia_matches, betfair_matches, caliente_matches, novibet_matches)
     
     def _get_pinnacle_league_matches(self, url: str) -> List[Dict]:
         """Get all matches from Pinnacle league page."""
@@ -197,6 +205,10 @@ class LeagueScanner:
         """Get matches from Novibet league page."""
         return self.novibet_api.get_league_matches(url)
     
+    def _get_playdoit_league_matches(self, url: str) -> List[Dict]:
+        """Get matches from PlayDoit league page."""
+        return self.playdoit_api.get_league_matches(url)
+    
     def _display_league_odds(self, matches: List[Dict], source_name: str):
         print(f"\n{'='*80}")
         print(f"{source_name.upper()} ODDS")
@@ -244,14 +256,14 @@ class LeagueScanner:
 
 def main():
     """Main function to run the league scanner."""
-    print("=== Novibet League Odds Scanner ===")
-    print("Display moneyline odds for Liga MX from Novibet\n")
+    print("=== Multi-Bookmaker League Odds Scanner ===")
+    print("Display moneyline odds for Liga MX from multiple bookmakers\n")
     
     scanner = LeagueScanner()
     
     while True:
         print("\nOptions:")
-        print("1. Scan Liga MX (Novibet)")
+        print("1. Scan Liga MX (All Bookmakers)")
         print("2. Exit")
         
         choice = input("\nEnter your choice (1-2): ").strip()
