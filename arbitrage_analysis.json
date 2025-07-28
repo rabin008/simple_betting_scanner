@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "source_file": "leagues_cup_odds_analysis.json",
+    "analysis_type": "arbitrage_analysis",
+    "total_matches": 18
+  },
+  "arbitrage_opportunities": [],
+  "near_arbitrage_opportunities": [
+    {
+      "teams": "la vs mazatlán",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 1.47,
+          "bookmaker": "Betfair"
+        },
+        "draw": {
+          "odd": 5.0,
+          "bookmaker": "Betfair"
+        },
+        "away": {
+          "odd": 7.6,
+          "bookmaker": "Betfair"
+        }
+      },
+      "total_implied_probability": 1.0119,
+      "margin_percentage": 1.19,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "toluca vs columbus",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 2.68,
+          "bookmaker": "Betfair"
+        },
+        "draw": {
+          "odd": 3.85,
+          "bookmaker": "Caliente"
+        },
+        "away": {
+          "odd": 2.6,
+          "bookmaker": "Caliente"
+        }
+      },
+      "total_implied_probability": 1.0175,
+      "margin_percentage": 1.75,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "pachuca vs san diego",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 2.81,
+          "bookmaker": "Pinnacle"
+        },
+        "draw": {
+          "odd": 3.75,
+          "bookmaker": "Betfair"
+        },
+        "away": {
+          "odd": 2.52,
+          "bookmaker": "Betfair"
+        }
+      },
+      "total_implied_probability": 1.0194,
+      "margin_percentage": 1.94,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "portland vs atlético san luis",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 1.85,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 4.25,
+          "bookmaker": "Pinnacle"
+        },
+        "away": {
+          "odd": 4.1,
+          "bookmaker": "Codere"
+        }
+      },
+      "total_implied_probability": 1.0197,
+      "margin_percentage": 1.97,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "minnesota vs querétaro",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 1.57,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 4.41,
+          "bookmaker": "Pinnacle"
+        },
+        "away": {
+          "odd": 6.0,
+          "bookmaker": "Betfair"
+        }
+      },
+      "total_implied_probability": 1.0304,
+      "margin_percentage": 3.04,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "tigres vs houston",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 2.09,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 3.65,
+          "bookmaker": "Betfair"
+        },
+        "away": {
+          "odd": 3.58,
+          "bookmaker": "Pinnacle"
+        }
+      },
+      "total_implied_probability": 1.0318,
+      "margin_percentage": 3.18,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "monterrey vs cincinnati",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 2.45,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 3.7,
+          "bookmaker": "Betfair"
+        },
+        "away": {
+          "odd": 2.82,
+          "bookmaker": "Pinnacle"
+        }
+      },
+      "total_implied_probability": 1.033,
+      "margin_percentage": 3.3,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "la galaxy vs tijuana",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 2.14,
+          "bookmaker": "Pinnacle"
+        },
+        "draw": {
+          "odd": 4.2,
+          "bookmaker": "Betfair"
+        },
+        "away": {
+          "odd": 3.05,
+          "bookmaker": "Novibet"
+        }
+      },
+      "total_implied_probability": 1.0333,
+      "margin_percentage": 3.33,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "montreal vs león",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 2.48,
+          "bookmaker": "Betfair"
+        },
+        "draw": {
+          "odd": 3.55,
+          "bookmaker": "Betfair"
+        },
+        "away": {
+          "odd": 2.85,
+          "bookmaker": "Novibet"
+        }
+      },
+      "total_implied_probability": 1.0358,
+      "margin_percentage": 3.58,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "nyc vs puebla",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 1.53,
+          "bookmaker": "Betfair"
+        },
+        "draw": {
+          "odd": 4.6,
+          "bookmaker": "Novibet"
+        },
+        "away": {
+          "odd": 6.0,
+          "bookmaker": "Betfair"
+        }
+      },
+      "total_implied_probability": 1.0377,
+      "margin_percentage": 3.77,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "pumas vs orlando city",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 3.75,
+          "bookmaker": "Betfair"
+        },
+        "draw": {
+          "odd": 3.75,
+          "bookmaker": "Caliente"
+        },
+        "away": {
+          "odd": 1.98,
+          "bookmaker": "Novibet"
+        }
+      },
+      "total_implied_probability": 1.0384,
+      "margin_percentage": 3.84,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "cruz azul vs seattle sounders",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 2.36,
+          "bookmaker": "Caliente"
+        },
+        "draw": {
+          "odd": 3.65,
+          "bookmaker": "Betfair"
+        },
+        "away": {
+          "odd": 2.93,
+          "bookmaker": "Pinnacle"
+        }
+      },
+      "total_implied_probability": 1.039,
+      "margin_percentage": 3.9,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "guadalajara vs red bulls",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 2.55,
+          "bookmaker": "Pinnacle"
+        },
+        "draw": {
+          "odd": 3.4,
+          "bookmaker": "Codere"
+        },
+        "away": {
+          "odd": 2.8,
+          "bookmaker": "Novibet"
+        }
+      },
+      "total_implied_probability": 1.0434,
+      "margin_percentage": 4.34,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "miami vs atlas",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 1.45,
+          "bookmaker": "Betfair"
+        },
+        "draw": {
+          "odd": 5.0,
+          "bookmaker": "Betfair"
+        },
+        "away": {
+          "odd": 6.5,
+          "bookmaker": "Codere"
+        }
+      },
+      "total_implied_probability": 1.0435,
+      "margin_percentage": 4.35,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "américa vs salt lake",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 1.82,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 3.9,
+          "bookmaker": "Novibet"
+        },
+        "away": {
+          "odd": 4.2,
+          "bookmaker": "Codere"
+        }
+      },
+      "total_implied_probability": 1.044,
+      "margin_percentage": 4.4,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "colorado vs santos laguna",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 1.87,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 3.75,
+          "bookmaker": "Pinnacle"
+        },
+        "away": {
+          "odd": 4.11,
+          "bookmaker": "Pinnacle"
+        }
+      },
+      "total_implied_probability": 1.0447,
+      "margin_percentage": 4.47,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    },
+    {
+      "teams": "charlotte vs juárez",
+      "coverage": 6,
+      "best_odds": {
+        "home": {
+          "odd": 1.77,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 4.0,
+          "bookmaker": "Novibet"
+        },
+        "away": {
+          "odd": 4.33,
+          "bookmaker": "Pinnacle"
+        }
+      },
+      "total_implied_probability": 1.0459,
+      "margin_percentage": 4.59,
+      "arbitrage_profit_per_100": 0.0,
+      "is_arbitrage": false,
+      "is_near_arbitrage": true
+    }
+  ],
+  "summary": {
+    "total_matches_analyzed": 18,
+    "arbitrage_opportunities": 0,
+    "near_arbitrage_opportunities": 17,
+    "total_opportunities": 17
+  }
+}
