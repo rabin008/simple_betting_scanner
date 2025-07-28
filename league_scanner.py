@@ -39,12 +39,12 @@ class LeagueScanner:
         
         # Define league URLs for each bookmaker
         self.leagues = {
-            "pinnacle": "https://www.pinnacle.com/es/soccer/mexico-liga-mx/matchups/#all",
-            "codere": "https://apuestas.codere.mx/es_MX/t/45349/Liga-MX",
-            "luckia": "https://www.luckia.mx/apuestas/futbol/liga-mx/55473/?date=sve",
-            "betfair": "https://www.betfair.com/exchange/plus/es/fútbol/méxico-liga-mx-apuestas-5627174",
-            "caliente": "https://sports.caliente.mx/es_MX/Apuestas-Futbol-Mexico",
-            "novibet": "https://www.novibet.mx/apuestas-deportivas/football-mexico/4561745/liga-mx/liga-mx/6430933",
+            "pinnacle": "https://www.pinnacle.com/es/soccer/north-america-leagues-cup/matchups/#all",
+            "codere": "https://apuestas.codere.mx/es_MX/t/50618/CONCACAF-Leagues-Cup",
+            "luckia": "https://www.luckia.mx/apuestas/futbol/leagues-cup/501563/?date=sve",
+            "betfair": "https://www.betfair.com/exchange/plus/es/fútbol/américa-del-norte-leagues-cup-apuestas-12250737",
+            "caliente": "https://sports.caliente.mx/es_MX/t/29935/Leagues-Cup",
+            "novibet": "https://www.novibet.mx/apuestas-deportivas/leagues-cup-2025/6544000/leagues-cup/leagues-cup/6544247",
             "playdoit": "https://www.playdoit.mx/#page=championship&championshipIds=10009&periodType=0",
             "bet365": "https://www.bet365.mx/#/AC/B1/C1/D1002/E119913149/F0/G40/",
             "betcris": "https://be.betcris.mx/es/apuestas-deportivas/ligas-de-mexico/america-del-norte/mexico-liga-mx/"
