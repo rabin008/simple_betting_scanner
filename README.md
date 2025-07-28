@@ -1,16 +1,19 @@
 # Sportsbook Scanner
 
-A comprehensive web scraping tool that retrieves soccer odds from **6 working sportsbooks** with 3 additional bookmakers in development. Currently supports Liga MX matches with real-time odds comparison across multiple platforms.
+A comprehensive web scraping and analysis tool that retrieves soccer odds from **6 working sportsbooks** and provides advanced betting analysis including arbitrage opportunities. Currently focuses on Leagues Cup matches with real-time odds comparison and profit analysis.
 
 ## Features
 
-- **League Scanner**: Scrapes entire Liga MX league pages from 6 working sportsbooks
+- **League Scanner**: Scrapes entire Leagues Cup league pages from 6 working sportsbooks
 - **Moneyline Odds**: Displays home, draw, and away odds for each match
 - **Web Scraping**: Uses Selenium to handle dynamic JavaScript content
 - **Multiple Sportsbooks**: Compare odds across 6 different bookmakers
 - **Real-time Data**: Scrapes live odds from public websites
 - **Data Export**: Saves results to JSON files for analysis
 - **Cross-Platform Support**: Works with global, Mexican, and European bookmakers
+- **Advanced Analysis**: Team name normalization and odds comparison
+- **Arbitrage Detection**: Identifies profitable betting opportunities
+- **Margin Analysis**: Calculates bookmaker margins and market efficiency
 
 ## Setup
 
@@ -29,17 +32,28 @@ python league_scanner.py
 ## Usage
 
 ### League Scanner (Main Tool)
-The primary functionality scrapes entire Liga MX leagues from all working sportsbooks:
+The primary functionality scrapes entire Leagues Cup leagues from all working sportsbooks:
 
 ```bash
 python league_scanner.py
 ```
 
 This will:
-- Load Liga MX pages from all 6 working sportsbooks
+- Load Leagues Cup pages from all 6 working sportsbooks
 - Display all matches with their moneyline odds
 - Show home, draw, and away odds for each match
 - Save results to JSON files for analysis
+
+### Data Analysis Pipeline
+After scraping, you can run the analysis tools:
+
+```bash
+# Clean and normalize odds data
+python clean_odds_analyzer.py
+
+# Analyze arbitrage opportunities
+python arbitrage_analyzer.py
+```
 
 ### Individual Match Scanner (Reference)
 For scraping specific match URLs (limited to Pinnacle and Codere):
@@ -74,6 +88,7 @@ python scanner.py
 
 ## Files
 
+### Core Scraping Tools
 - `league_scanner.py` - Main comprehensive league scanning functionality
 - `pinnacle_api.py` - Pinnacle Sports scraper
 - `codere_api.py` - Codere scraper
@@ -86,6 +101,16 @@ python scanner.py
 - `betcris_api.py` - Betcris scraper *(commented out)*
 - `scanner.py` - Individual match scanner (reference code)
 - `save_results.py` - Data export functionality
+
+### Analysis Tools
+- `clean_odds_analyzer.py` - Normalizes team names and compares odds across bookmakers
+- `arbitrage_analyzer.py` - Identifies arbitrage opportunities and calculates margins
+
+### Data Files
+- `liga_mx_odds_20250728_105053.json` - Raw scraped odds data
+- `leagues_cup_odds_analysis.json` - Processed and normalized odds analysis
+- `arbitrage_analysis.json` - Arbitrage opportunity analysis results
+
 - `requirements.txt` - Python dependencies
 
 ## Dependencies
@@ -110,12 +135,48 @@ python scanner.py
 - **Debug Support**: HTML page sources saved for troubleshooting
 - **Error Recovery**: Graceful handling of scraping failures
 
+### Analysis Capabilities
+- **Team Name Normalization**: Handles variations across bookmakers
+- **Odds Comparison**: Finds best odds for each outcome
+- **Arbitrage Detection**: Identifies profitable betting opportunities
+- **Margin Analysis**: Calculates bookmaker margins and market efficiency
+- **Coverage Analysis**: Tracks how many bookmakers cover each match
+
+## Analysis Pipeline
+
+### 1. Data Collection
+```bash
+python league_scanner.py
+```
+Scrapes odds from all 6 working sportsbooks for Leagues Cup matches.
+
+### 2. Data Processing
+```bash
+python clean_odds_analyzer.py
+```
+Normalizes team names, compares odds across bookmakers, and identifies best odds.
+
+### 3. Arbitrage Analysis
+```bash
+python arbitrage_analyzer.py
+```
+Analyzes margins, identifies arbitrage opportunities, and calculates potential profits.
+
 ## Development Status
 
 ### Working Bookmakers (6)
-All 6 working bookmakers are fully functional and actively scrape Liga MX odds.
+All 6 working bookmakers are fully functional and actively scrape Leagues Cup odds.
 
 ### Development Challenges
 - **Bet365**: Sophisticated anti-scraping measures require advanced techniques
 - **PlayDoit**: Iframe-based system needs specialized handling
-- **Betcris**: Authentication requirements need to be resolved 
+- **Betcris**: Authentication requirements need to be resolved
+
+## Recent Analysis Results
+
+The latest analysis of Leagues Cup matches shows:
+- **18 Matches** analyzed across 6 sportsbooks
+- **17 Near-Arbitrage** opportunities (low margin < 5%)
+- **0 Actual Arbitrage** opportunities (markets are efficient)
+- **Best Margins**: LA vs Mazatlán (1.19%), Toluca vs Columbus (1.75%)
+- **Market Efficiency**: Very competitive odds across all bookmakers 
