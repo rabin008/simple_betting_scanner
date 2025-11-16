@@ -338,7 +338,7 @@ def analyze_leagues_cup_odds(json_file):
 
 def main():
     """Main function."""
-    json_file = "liga_mx_odds_20250728_105053.json"
+    json_file = "liga_mx_odds_20250801_090532.json"
     
     try:
         results = analyze_leagues_cup_odds(json_file)

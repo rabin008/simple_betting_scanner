@@ -1,525 +1,921 @@
 {
   "metadata": {
-    "source_file": "liga_mx_odds_20250728_105053.json",
-    "analysis_date": "2025-07-28T10:50:53.975831",
+    "source_file": "liga_mx_odds_20250801_090532.json",
+    "analysis_date": "2025-08-01T09:05:32.577296",
     "total_bookmakers": 6,
     "total_matches": 124,
-    "leagues_cup_matches_found": 18,
+    "leagues_cup_matches_found": 24,
     "analysis_type": "leagues_cup_odds_analysis"
   },
   "matches": [
     {
-      "teams": "montreal vs león",
+      "teams": "columbus vs puebla",
       "coverage": 6,
       "all_odds": [
         {
           "bookmaker": "Pinnacle",
-          "home": 2.47,
-          "draw": 3.46,
-          "away": 2.77
-        },
-        {
-          "bookmaker": "Codere",
-          "home": 2.45,
-          "draw": 3.3,
-          "away": 2.8
-        },
-        {
-          "bookmaker": "Luckia",
-          "home": 2.38,
-          "draw": 3.4,
-          "away": 2.75
-        },
-        {
-          "bookmaker": "Betfair",
-          "home": 2.48,
-          "draw": 3.55,
-          "away": 2.78
-        },
-        {
-          "bookmaker": "Caliente",
-          "home": 2.44,
-          "draw": 3.4,
-          "away": 2.82
-        },
-        {
-          "bookmaker": "Novibet",
-          "home": 2.45,
-          "draw": 3.45,
-          "away": 2.85
-        }
-      ],
-      "best_odds": {
-        "home": {
-          "odd": 2.48,
-          "bookmaker": "Betfair"
-        },
-        "draw": {
-          "odd": 3.55,
-          "bookmaker": "Betfair"
-        },
-        "away": {
-          "odd": 2.85,
-          "bookmaker": "Novibet"
-        }
-      }
-    },
-    {
-      "teams": "toluca vs columbus",
-      "coverage": 6,
-      "all_odds": [
-        {
-          "bookmaker": "Pinnacle",
-          "home": 2.59,
-          "draw": 3.75,
-          "away": 2.49
-        },
-        {
-          "bookmaker": "Codere",
-          "home": 2.65,
-          "draw": 3.5,
-          "away": 2.45
-        },
-        {
-          "bookmaker": "Luckia",
-          "home": 2.54,
-          "draw": 3.6,
-          "away": 2.44
-        },
-        {
-          "bookmaker": "Betfair",
-          "home": 2.68,
-          "draw": 3.8,
-          "away": 2.5
-        },
-        {
-          "bookmaker": "Caliente",
-          "home": 2.42,
-          "draw": 3.85,
-          "away": 2.6
-        },
-        {
-          "bookmaker": "Novibet",
-          "home": 2.6,
-          "draw": 3.7,
-          "away": 2.5
-        }
-      ],
-      "best_odds": {
-        "home": {
-          "odd": 2.68,
-          "bookmaker": "Betfair"
-        },
-        "draw": {
-          "odd": 3.85,
-          "bookmaker": "Caliente"
-        },
-        "away": {
-          "odd": 2.6,
-          "bookmaker": "Caliente"
-        }
-      }
-    },
-    {
-      "teams": "nyc vs puebla",
-      "coverage": 6,
-      "all_odds": [
-        {
-          "bookmaker": "Pinnacle",
-          "home": 1.515,
-          "draw": 4.34,
-          "away": 5.81
-        },
-        {
-          "bookmaker": "Codere",
-          "home": 1.5,
-          "draw": 4.3,
-          "away": 5.75
-        },
-        {
-          "bookmaker": "Luckia",
-          "home": 1.5,
-          "draw": 4.35,
-          "away": 5.4
-        },
-        {
-          "bookmaker": "Betfair",
-          "home": 1.53,
-          "draw": 4.4,
-          "away": 6.0
-        },
-        {
-          "bookmaker": "Caliente",
-          "home": 1.52,
-          "draw": 4.45,
-          "away": 5.75
-        },
-        {
-          "bookmaker": "Novibet",
-          "home": 1.53,
-          "draw": 4.6,
-          "away": 5.6
-        }
-      ],
-      "best_odds": {
-        "home": {
-          "odd": 1.53,
-          "bookmaker": "Betfair"
-        },
-        "draw": {
-          "odd": 4.6,
-          "bookmaker": "Novibet"
-        },
-        "away": {
-          "odd": 6.0,
-          "bookmaker": "Betfair"
-        }
-      }
-    },
-    {
-      "teams": "tigres vs houston",
-      "coverage": 6,
-      "all_odds": [
-        {
-          "bookmaker": "Pinnacle",
-          "home": 2.04,
-          "draw": 3.48,
-          "away": 3.58
-        },
-        {
-          "bookmaker": "Codere",
-          "home": 2.05,
-          "draw": 3.5,
-          "away": 3.35
-        },
-        {
-          "bookmaker": "Luckia",
-          "home": 2.02,
-          "draw": 3.55,
-          "away": 3.3
-        },
-        {
-          "bookmaker": "Betfair",
-          "home": 2.04,
-          "draw": 3.65,
-          "away": 3.45
-        },
-        {
-          "bookmaker": "Caliente",
-          "home": 2.02,
-          "draw": 3.6,
-          "away": 3.5
-        },
-        {
-          "bookmaker": "Novibet",
-          "home": 2.09,
-          "draw": 3.6,
-          "away": 3.4
-        }
-      ],
-      "best_odds": {
-        "home": {
-          "odd": 2.09,
-          "bookmaker": "Novibet"
-        },
-        "draw": {
-          "odd": 3.65,
-          "bookmaker": "Betfair"
-        },
-        "away": {
-          "odd": 3.58,
-          "bookmaker": "Pinnacle"
-        }
-      }
-    },
-    {
-      "teams": "la vs mazatlán",
-      "coverage": 6,
-      "all_odds": [
-        {
-          "bookmaker": "Pinnacle",
-          "home": 1.423,
-          "draw": 4.7,
+          "home": 1.429,
+          "draw": 5.09,
           "away": 6.74
         },
         {
           "bookmaker": "Codere",
           "home": 1.4,
           "draw": 4.8,
-          "away": 6.75
+          "away": 7.0
         },
         {
           "bookmaker": "Luckia",
-          "home": 1.41,
-          "draw": 4.75,
-          "away": 6.3
+          "home": 1.42,
+          "draw": 5.0,
+          "away": 6.5
         },
         {
           "bookmaker": "Betfair",
-          "home": 1.47,
-          "draw": 5.0,
-          "away": 7.6
+          "home": 1.45,
+          "draw": 5.2,
+          "away": 7.2
         },
         {
           "bookmaker": "Caliente",
           "home": 1.42,
-          "draw": 4.85,
-          "away": 6.8
+          "draw": 4.9,
+          "away": 6.6
         },
         {
           "bookmaker": "Novibet",
-          "home": 1.44,
+          "home": 1.47,
           "draw": 4.95,
-          "away": 6.4
+          "away": 7.0
         }
       ],
       "best_odds": {
         "home": {
           "odd": 1.47,
-          "bookmaker": "Betfair"
+          "bookmaker": "Novibet"
         },
         "draw": {
-          "odd": 5.0,
+          "odd": 5.2,
           "bookmaker": "Betfair"
         },
         "away": {
-          "odd": 7.6,
+          "odd": 7.2,
           "bookmaker": "Betfair"
         }
       }
     },
     {
-      "teams": "pachuca vs san diego",
+      "teams": "houston vs mazatlán",
       "coverage": 6,
       "all_odds": [
         {
           "bookmaker": "Pinnacle",
-          "home": 2.81,
-          "draw": 3.68,
-          "away": 2.34
+          "home": 1.869,
+          "draw": 3.89,
+          "away": 4.0
         },
         {
           "bookmaker": "Codere",
-          "home": 2.7,
-          "draw": 3.5,
-          "away": 2.4
+          "home": 1.82,
+          "draw": 3.75,
+          "away": 3.9
         },
         {
           "bookmaker": "Luckia",
-          "home": 2.67,
-          "draw": 3.55,
-          "away": 2.36
+          "home": 1.833,
+          "draw": 3.9,
+          "away": 3.9
         },
         {
           "bookmaker": "Betfair",
-          "home": 2.74,
-          "draw": 3.75,
-          "away": 2.52
+          "home": 1.89,
+          "draw": 3.95,
+          "away": 4.1
         },
         {
           "bookmaker": "Caliente",
-          "home": 2.74,
-          "draw": 3.6,
-          "away": 2.42
+          "home": 1.85,
+          "draw": 3.8,
+          "away": 3.9
         },
         {
           "bookmaker": "Novibet",
-          "home": 2.75,
-          "draw": 3.6,
-          "away": 2.45
+          "home": 1.96,
+          "draw": 3.85,
+          "away": 3.95
         }
       ],
       "best_odds": {
         "home": {
-          "odd": 2.81,
+          "odd": 1.96,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 3.95,
+          "bookmaker": "Betfair"
+        },
+        "away": {
+          "odd": 4.1,
+          "bookmaker": "Betfair"
+        }
+      }
+    },
+    {
+      "teams": "toluca vs montreal",
+      "coverage": 6,
+      "all_odds": [
+        {
+          "bookmaker": "Pinnacle",
+          "home": 1.549,
+          "draw": 4.6,
+          "away": 5.54
+        },
+        {
+          "bookmaker": "Codere",
+          "home": 1.55,
+          "draw": 4.3,
+          "away": 5.25
+        },
+        {
+          "bookmaker": "Luckia",
+          "home": 1.529,
+          "draw": 4.4,
+          "away": 5.6
+        },
+        {
+          "bookmaker": "Betfair",
+          "home": 1.61,
+          "draw": 4.5,
+          "away": 5.6
+        },
+        {
+          "bookmaker": "Caliente",
+          "home": 1.56,
+          "draw": 4.45,
+          "away": 5.2
+        },
+        {
+          "bookmaker": "Novibet",
+          "home": 1.64,
+          "draw": 4.6,
+          "away": 5.1
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 1.64,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 4.6,
           "bookmaker": "Pinnacle"
         },
-        "draw": {
-          "odd": 3.75,
-          "bookmaker": "Betfair"
-        },
         "away": {
-          "odd": 2.52,
-          "bookmaker": "Betfair"
+          "odd": 5.6,
+          "bookmaker": "Luckia"
         }
       }
     },
     {
-      "teams": "miami vs atlas",
+      "teams": "la vs pachuca",
       "coverage": 6,
       "all_odds": [
         {
           "bookmaker": "Pinnacle",
-          "home": 1.418,
-          "draw": 4.96,
-          "away": 6.37
+          "home": 1.819,
+          "draw": 3.98,
+          "away": 4.16
         },
         {
           "bookmaker": "Codere",
-          "home": 1.43,
-          "draw": 4.75,
-          "away": 6.5
+          "home": 1.75,
+          "draw": 3.75,
+          "away": 4.2
         },
         {
           "bookmaker": "Luckia",
-          "home": 1.429,
-          "draw": 4.75,
-          "away": 5.9
+          "home": 1.813,
+          "draw": 3.85,
+          "away": 4.1
         },
         {
           "bookmaker": "Betfair",
-          "home": 1.45,
-          "draw": 5.0,
-          "away": 6.4
+          "home": 1.89,
+          "draw": 4.0,
+          "away": 4.2
         },
         {
           "bookmaker": "Caliente",
-          "home": 1.45,
-          "draw": 4.85,
-          "away": 6.2
+          "home": 1.82,
+          "draw": 3.8,
+          "away": 4.1
         },
         {
           "bookmaker": "Novibet",
-          "home": 1.45,
-          "draw": 4.8,
-          "away": 6.5
+          "home": 1.87,
+          "draw": 4.0,
+          "away": 4.2
         }
       ],
       "best_odds": {
         "home": {
-          "odd": 1.45,
+          "odd": 1.89,
           "bookmaker": "Betfair"
         },
         "draw": {
-          "odd": 5.0,
+          "odd": 4.0,
           "bookmaker": "Betfair"
         },
         "away": {
-          "odd": 6.5,
+          "odd": 4.2,
           "bookmaker": "Codere"
         }
       }
     },
     {
-      "teams": "pumas vs orlando city",
+      "teams": "tigres vs san diego",
       "coverage": 6,
       "all_odds": [
         {
           "bookmaker": "Pinnacle",
-          "home": 3.58,
+          "home": 2.18,
           "draw": 3.74,
-          "away": 1.961
+          "away": 3.13
         },
         {
           "bookmaker": "Codere",
-          "home": 3.6,
-          "draw": 3.7,
-          "away": 1.91
+          "home": 2.1,
+          "draw": 3.5,
+          "away": 3.2
         },
         {
           "bookmaker": "Luckia",
-          "home": 3.45,
+          "home": 2.15,
           "draw": 3.65,
-          "away": 1.926
+          "away": 3.1
         },
         {
           "bookmaker": "Betfair",
-          "home": 3.75,
-          "draw": 3.7,
-          "away": 1.92
+          "home": 2.24,
+          "draw": 3.75,
+          "away": 3.2
         },
         {
           "bookmaker": "Caliente",
-          "home": 3.6,
-          "draw": 3.75,
-          "away": 1.95
+          "home": 2.2,
+          "draw": 3.55,
+          "away": 3.1
         },
         {
           "bookmaker": "Novibet",
-          "home": 3.6,
+          "home": 2.2,
           "draw": 3.75,
-          "away": 1.98
+          "away": 3.35
         }
       ],
       "best_odds": {
         "home": {
-          "odd": 3.75,
+          "odd": 2.24,
           "bookmaker": "Betfair"
         },
         "draw": {
           "odd": 3.75,
-          "bookmaker": "Caliente"
+          "bookmaker": "Betfair"
         },
         "away": {
-          "odd": 1.98,
+          "odd": 3.35,
           "bookmaker": "Novibet"
         }
       }
     },
     {
-      "teams": "minnesota vs querétaro",
+      "teams": "miami vs necaxa",
       "coverage": 6,
       "all_odds": [
         {
           "bookmaker": "Pinnacle",
-          "home": 1.526,
-          "draw": 4.41,
-          "away": 5.55
+          "home": 1.543,
+          "draw": 4.82,
+          "away": 4.83
         },
         {
           "bookmaker": "Codere",
           "home": 1.5,
-          "draw": 4.3,
-          "away": 5.75
+          "draw": 4.5,
+          "away": 5.5
         },
         {
           "bookmaker": "Luckia",
-          "home": 1.521,
-          "draw": 4.25,
-          "away": 5.3
+          "home": 1.541,
+          "draw": 4.6,
+          "away": 5.0
         },
         {
           "bookmaker": "Betfair",
-          "home": 1.52,
-          "draw": 4.4,
-          "away": 6.0
+          "home": 1.55,
+          "draw": 4.8,
+          "away": 5.5
         },
         {
           "bookmaker": "Caliente",
-          "home": 1.53,
-          "draw": 4.35,
-          "away": 5.7
+          "home": 1.54,
+          "draw": 4.6,
+          "away": 5.2
         },
         {
           "bookmaker": "Novibet",
-          "home": 1.57,
-          "draw": 4.35,
-          "away": 5.45
+          "home": 1.55,
+          "draw": 4.8,
+          "away": 5.0
         }
       ],
       "best_odds": {
         "home": {
-          "odd": 1.57,
-          "bookmaker": "Novibet"
+          "odd": 1.55,
+          "bookmaker": "Betfair"
         },
         "draw": {
-          "odd": 4.41,
+          "odd": 4.82,
           "bookmaker": "Pinnacle"
         },
         "away": {
-          "odd": 6.0,
+          "odd": 5.5,
+          "bookmaker": "Codere"
+        }
+      }
+    },
+    {
+      "teams": "salt lake vs atlético san luis",
+      "coverage": 6,
+      "all_odds": [
+        {
+          "bookmaker": "Pinnacle",
+          "home": 1.729,
+          "draw": 3.97,
+          "away": 4.35
+        },
+        {
+          "bookmaker": "Codere",
+          "home": 1.72,
+          "draw": 3.8,
+          "away": 4.4
+        },
+        {
+          "bookmaker": "Luckia",
+          "home": 1.73,
+          "draw": 3.9,
+          "away": 4.2
+        },
+        {
+          "bookmaker": "Betfair",
+          "home": 1.09,
+          "draw": 3.9,
+          "away": 1.34
+        },
+        {
+          "bookmaker": "Caliente",
+          "home": 1.74,
+          "draw": 3.9,
+          "away": 4.35
+        },
+        {
+          "bookmaker": "Novibet",
+          "home": 1.78,
+          "draw": 3.95,
+          "away": 4.25
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 1.78,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 3.97,
+          "bookmaker": "Pinnacle"
+        },
+        "away": {
+          "odd": 4.4,
+          "bookmaker": "Codere"
+        }
+      }
+    },
+    {
+      "teams": "guadalajara vs charlotte",
+      "coverage": 6,
+      "all_odds": [
+        {
+          "bookmaker": "Pinnacle",
+          "home": 2.21,
+          "draw": 3.51,
+          "away": 3.04
+        },
+        {
+          "bookmaker": "Codere",
+          "home": 2.2,
+          "draw": 3.6,
+          "away": 3.0
+        },
+        {
+          "bookmaker": "Luckia",
+          "home": 2.23,
+          "draw": 3.6,
+          "away": 2.9
+        },
+        {
+          "bookmaker": "Betfair",
+          "home": 1.04,
+          "draw": 1.01,
+          "away": 1.04
+        },
+        {
+          "bookmaker": "Caliente",
+          "home": 2.4,
+          "draw": 3.6,
+          "away": 2.75
+        },
+        {
+          "bookmaker": "Novibet",
+          "home": 2.25,
+          "draw": 3.55,
+          "away": 2.95
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 2.4,
+          "bookmaker": "Caliente"
+        },
+        "draw": {
+          "odd": 3.6,
+          "bookmaker": "Codere"
+        },
+        "away": {
+          "odd": 3.04,
+          "bookmaker": "Pinnacle"
+        }
+      }
+    },
+    {
+      "teams": "monterrey vs red bulls",
+      "coverage": 6,
+      "all_odds": [
+        {
+          "bookmaker": "Pinnacle",
+          "home": 2.24,
+          "draw": 3.5,
+          "away": 3.0
+        },
+        {
+          "bookmaker": "Codere",
+          "home": 2.2,
+          "draw": 3.5,
+          "away": 3.05
+        },
+        {
+          "bookmaker": "Luckia",
+          "home": 2.27,
+          "draw": 3.55,
+          "away": 2.88
+        },
+        {
+          "bookmaker": "Betfair",
+          "home": 2.06,
+          "draw": 1.01,
+          "away": 1.04
+        },
+        {
+          "bookmaker": "Caliente",
+          "home": 2.4,
+          "draw": 3.6,
+          "away": 2.75
+        },
+        {
+          "bookmaker": "Novibet",
+          "home": 2.3,
+          "draw": 3.55,
+          "away": 2.9
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 2.4,
+          "bookmaker": "Caliente"
+        },
+        "draw": {
+          "odd": 3.6,
+          "bookmaker": "Caliente"
+        },
+        "away": {
+          "odd": 3.05,
+          "bookmaker": "Codere"
+        }
+      }
+    },
+    {
+      "teams": "orlando vs atlas",
+      "coverage": 5,
+      "all_odds": [
+        {
+          "bookmaker": "Pinnacle",
+          "home": 1.645,
+          "draw": 4.13,
+          "away": 4.74
+        },
+        {
+          "bookmaker": "Codere",
+          "home": 1.65,
+          "draw": 4.0,
+          "away": 4.8
+        },
+        {
+          "bookmaker": "Luckia",
+          "home": 1.671,
+          "draw": 4.0,
+          "away": 4.5
+        },
+        {
+          "bookmaker": "Betfair",
+          "home": 1.66,
+          "draw": 3.6,
+          "away": 4.1
+        },
+        {
+          "bookmaker": "Caliente",
+          "home": 1.68,
+          "draw": 4.1,
+          "away": 4.6
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 1.68,
+          "bookmaker": "Caliente"
+        },
+        "draw": {
+          "odd": 4.13,
+          "bookmaker": "Pinnacle"
+        },
+        "away": {
+          "odd": 4.8,
+          "bookmaker": "Codere"
+        }
+      }
+    },
+    {
+      "teams": "pumas vs atlanta",
+      "coverage": 5,
+      "all_odds": [
+        {
+          "bookmaker": "Pinnacle",
+          "home": 2.01,
+          "draw": 3.67,
+          "away": 3.49
+        },
+        {
+          "bookmaker": "Codere",
+          "home": 2.0,
+          "draw": 3.6,
+          "away": 3.4
+        },
+        {
+          "bookmaker": "Betfair",
+          "home": 2.04,
+          "draw": 3.9,
+          "away": 3.5
+        },
+        {
+          "bookmaker": "Caliente",
+          "home": 2.04,
+          "draw": 3.7,
+          "away": 3.35
+        },
+        {
+          "bookmaker": "Novibet",
+          "home": 2.07,
+          "draw": 3.75,
+          "away": 3.35
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 2.07,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 3.9,
+          "bookmaker": "Betfair"
+        },
+        "away": {
+          "odd": 3.5,
           "bookmaker": "Betfair"
         }
       }
     },
     {
-      "teams": "américa vs salt lake",
-      "coverage": 6,
+      "teams": "cincinnati vs juárez",
+      "coverage": 5,
       "all_odds": [
         {
           "bookmaker": "Pinnacle",
+          "home": 1.787,
+          "draw": 3.85,
+          "away": 3.99
+        },
+        {
+          "bookmaker": "Luckia",
+          "home": 1.781,
+          "draw": 3.85,
+          "away": 4.0
+        },
+        {
+          "bookmaker": "Betfair",
+          "home": 1.21,
+          "draw": 2.82,
+          "away": 1.87
+        },
+        {
+          "bookmaker": "Caliente",
           "home": 1.8,
+          "draw": 3.75,
+          "away": 4.25
+        },
+        {
+          "bookmaker": "Novibet",
+          "home": 1.83,
           "draw": 3.8,
+          "away": 3.95
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 1.83,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 3.85,
+          "bookmaker": "Pinnacle"
+        },
+        "away": {
+          "odd": 4.25,
+          "bookmaker": "Caliente"
+        }
+      }
+    },
+    {
+      "teams": "la galaxy vs cruz azul",
+      "coverage": 5,
+      "all_odds": [
+        {
+          "bookmaker": "Pinnacle",
+          "home": 2.73,
+          "draw": 3.49,
+          "away": 2.43
+        },
+        {
+          "bookmaker": "Codere",
+          "home": 2.45,
+          "draw": 3.5,
+          "away": 2.65
+        },
+        {
+          "bookmaker": "Luckia",
+          "home": 2.6,
+          "draw": 3.6,
+          "away": 2.46
+        },
+        {
+          "bookmaker": "Betfair",
+          "home": 2.66,
+          "draw": 2.46,
+          "away": 1.38
+        },
+        {
+          "bookmaker": "Novibet",
+          "home": 2.65,
+          "draw": 3.6,
+          "away": 2.5
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 2.73,
+          "bookmaker": "Pinnacle"
+        },
+        "draw": {
+          "odd": 3.6,
+          "bookmaker": "Luckia"
+        },
+        "away": {
+          "odd": 2.65,
+          "bookmaker": "Codere"
+        }
+      }
+    },
+    {
+      "teams": "américa vs minnesota",
+      "coverage": 4,
+      "all_odds": [
+        {
+          "bookmaker": "Luckia",
+          "home": 1.699,
+          "draw": 4.1,
+          "away": 4.2
+        },
+        {
+          "bookmaker": "Betfair",
+          "home": 1.82,
+          "draw": 4.2,
+          "away": 4.2
+        },
+        {
+          "bookmaker": "Caliente",
+          "home": 1.79,
+          "draw": 3.9,
+          "away": 4.1
+        },
+        {
+          "bookmaker": "Novibet",
+          "home": 1.75,
+          "draw": 4.0,
+          "away": 4.3
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 1.82,
+          "bookmaker": "Betfair"
+        },
+        "draw": {
+          "odd": 4.2,
+          "bookmaker": "Betfair"
+        },
+        "away": {
+          "odd": 4.3,
+          "bookmaker": "Novibet"
+        }
+      }
+    },
+    {
+      "teams": "new york city vs león",
+      "coverage": 3,
+      "all_odds": [
+        {
+          "bookmaker": "Pinnacle",
+          "home": 1.591,
+          "draw": 4.26,
+          "away": 4.89
+        },
+        {
+          "bookmaker": "Betfair",
+          "home": 1.73,
+          "draw": 4.3,
+          "away": 4.9
+        },
+        {
+          "bookmaker": "Novibet",
+          "home": 1.7,
+          "draw": 4.5,
+          "away": 4.65
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 1.73,
+          "bookmaker": "Betfair"
+        },
+        "draw": {
+          "odd": 4.5,
+          "bookmaker": "Novibet"
+        },
+        "away": {
+          "odd": 4.9,
+          "bookmaker": "Betfair"
+        }
+      }
+    },
+    {
+      "teams": "portland timbers vs querétaro",
+      "coverage": 3,
+      "all_odds": [
+        {
+          "bookmaker": "Pinnacle",
+          "home": 1.568,
+          "draw": 4.33,
+          "away": 5.16
+        },
+        {
+          "bookmaker": "Luckia",
+          "home": 1.581,
+          "draw": 4.25,
+          "away": 4.9
+        },
+        {
+          "bookmaker": "Caliente",
+          "home": 1.58,
+          "draw": 4.3,
+          "away": 5.2
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 1.581,
+          "bookmaker": "Luckia"
+        },
+        "draw": {
+          "odd": 4.33,
+          "bookmaker": "Pinnacle"
+        },
+        "away": {
+          "odd": 5.2,
+          "bookmaker": "Caliente"
+        }
+      }
+    },
+    {
+      "teams": "nyc vs león",
+      "coverage": 3,
+      "all_odds": [
+        {
+          "bookmaker": "Codere",
+          "home": 1.65,
+          "draw": 4.0,
+          "away": 4.75
+        },
+        {
+          "bookmaker": "Luckia",
+          "home": 1.649,
+          "draw": 4.25,
+          "away": 4.6
+        },
+        {
+          "bookmaker": "Caliente",
+          "home": 1.65,
+          "draw": 4.1,
+          "away": 4.8
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 1.65,
+          "bookmaker": "Codere"
+        },
+        "draw": {
+          "odd": 4.25,
+          "bookmaker": "Luckia"
+        },
+        "away": {
+          "odd": 4.8,
+          "bookmaker": "Caliente"
+        }
+      }
+    },
+    {
+      "teams": "portland vs querétaro",
+      "coverage": 3,
+      "all_odds": [
+        {
+          "bookmaker": "Codere",
+          "home": 1.57,
+          "draw": 4.1,
+          "away": 5.25
+        },
+        {
+          "bookmaker": "Betfair",
+          "home": 1.57,
+          "draw": 1.2,
+          "away": 4.7
+        },
+        {
+          "bookmaker": "Novibet",
+          "home": 1.63,
+          "draw": 4.25,
+          "away": 4.95
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 1.63,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 4.25,
+          "bookmaker": "Novibet"
+        },
+        "away": {
+          "odd": 5.25,
+          "bookmaker": "Codere"
+        }
+      }
+    },
+    {
+      "teams": "america vs minnesota",
+      "coverage": 2,
+      "all_odds": [
+        {
+          "bookmaker": "Pinnacle",
+          "home": 1.751,
+          "draw": 4.01,
           "away": 4.16
         },
         {
@@ -527,40 +923,16 @@
           "home": 1.75,
           "draw": 3.8,
           "away": 4.2
-        },
-        {
-          "bookmaker": "Luckia",
-          "home": 1.781,
-          "draw": 3.8,
-          "away": 3.9
-        },
-        {
-          "bookmaker": "Betfair",
-          "home": 1.8,
-          "draw": 3.85,
-          "away": 4.1
-        },
-        {
-          "bookmaker": "Caliente",
-          "home": 1.81,
-          "draw": 3.85,
-          "away": 4.0
-        },
-        {
-          "bookmaker": "Novibet",
-          "home": 1.82,
-          "draw": 3.9,
-          "away": 4.05
         }
       ],
       "best_odds": {
         "home": {
-          "odd": 1.82,
-          "bookmaker": "Novibet"
+          "odd": 1.751,
+          "bookmaker": "Pinnacle"
         },
         "draw": {
-          "odd": 3.9,
-          "bookmaker": "Novibet"
+          "odd": 4.01,
+          "bookmaker": "Pinnacle"
         },
         "away": {
           "odd": 4.2,
@@ -569,425 +941,131 @@
       }
     },
     {
-      "teams": "portland vs atlético san luis",
-      "coverage": 6,
+      "teams": "pumas vs atlanta.",
+      "coverage": 1,
       "all_odds": [
         {
-          "bookmaker": "Pinnacle",
-          "home": 1.826,
-          "draw": 4.25,
-          "away": 3.63
-        },
-        {
-          "bookmaker": "Codere",
-          "home": 1.75,
-          "draw": 3.9,
-          "away": 4.1
-        },
-        {
           "bookmaker": "Luckia",
-          "home": 1.769,
-          "draw": 4.1,
-          "away": 3.7
+          "home": 2.02,
+          "draw": 3.7,
+          "away": 3.3
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 2.02,
+          "bookmaker": "Luckia"
         },
-        {
-          "bookmaker": "Betfair",
-          "home": 1.79,
-          "draw": 4.1,
-          "away": 4.1
+        "draw": {
+          "odd": 3.7,
+          "bookmaker": "Luckia"
         },
+        "away": {
+          "odd": 3.3,
+          "bookmaker": "Luckia"
+        }
+      }
+    },
+    {
+      "teams": "colorado vs tijuana",
+      "coverage": 1,
+      "all_odds": [
         {
           "bookmaker": "Caliente",
-          "home": 1.81,
-          "draw": 4.1,
-          "away": 3.8
-        },
-        {
-          "bookmaker": "Novibet",
-          "home": 1.85,
-          "draw": 4.1,
+          "home": 1.9,
+          "draw": 3.75,
           "away": 3.75
         }
       ],
       "best_odds": {
         "home": {
-          "odd": 1.85,
-          "bookmaker": "Novibet"
-        },
-        "draw": {
-          "odd": 4.25,
-          "bookmaker": "Pinnacle"
-        },
-        "away": {
-          "odd": 4.1,
-          "bookmaker": "Codere"
-        }
-      }
-    },
-    {
-      "teams": "monterrey vs cincinnati",
-      "coverage": 6,
-      "all_odds": [
-        {
-          "bookmaker": "Pinnacle",
-          "home": 2.38,
-          "draw": 3.55,
-          "away": 2.82
-        },
-        {
-          "bookmaker": "Codere",
-          "home": 2.4,
-          "draw": 3.5,
-          "away": 2.7
-        },
-        {
-          "bookmaker": "Luckia",
-          "home": 2.36,
-          "draw": 3.45,
-          "away": 2.66
-        },
-        {
-          "bookmaker": "Betfair",
-          "home": 2.34,
-          "draw": 3.7,
-          "away": 2.72
-        },
-        {
-          "bookmaker": "Caliente",
-          "home": 2.4,
-          "draw": 3.5,
-          "away": 2.72
-        },
-        {
-          "bookmaker": "Novibet",
-          "home": 2.45,
-          "draw": 3.5,
-          "away": 2.8
-        }
-      ],
-      "best_odds": {
-        "home": {
-          "odd": 2.45,
-          "bookmaker": "Novibet"
-        },
-        "draw": {
-          "odd": 3.7,
-          "bookmaker": "Betfair"
-        },
-        "away": {
-          "odd": 2.82,
-          "bookmaker": "Pinnacle"
-        }
-      }
-    },
-    {
-      "teams": "charlotte vs juárez",
-      "coverage": 6,
-      "all_odds": [
-        {
-          "bookmaker": "Pinnacle",
-          "home": 1.729,
-          "draw": 3.98,
-          "away": 4.33
-        },
-        {
-          "bookmaker": "Codere",
-          "home": 1.75,
-          "draw": 3.8,
-          "away": 4.2
-        },
-        {
-          "bookmaker": "Luckia",
-          "home": 1.719,
-          "draw": 3.85,
-          "away": 4.1
-        },
-        {
-          "bookmaker": "Betfair",
-          "home": 1.76,
-          "draw": 3.95,
-          "away": 4.2
-        },
-        {
-          "bookmaker": "Caliente",
-          "home": 1.74,
-          "draw": 3.85,
-          "away": 4.2
-        },
-        {
-          "bookmaker": "Novibet",
-          "home": 1.77,
-          "draw": 4.0,
-          "away": 4.25
-        }
-      ],
-      "best_odds": {
-        "home": {
-          "odd": 1.77,
-          "bookmaker": "Novibet"
-        },
-        "draw": {
-          "odd": 4.0,
-          "bookmaker": "Novibet"
-        },
-        "away": {
-          "odd": 4.33,
-          "bookmaker": "Pinnacle"
-        }
-      }
-    },
-    {
-      "teams": "guadalajara vs red bulls",
-      "coverage": 6,
-      "all_odds": [
-        {
-          "bookmaker": "Pinnacle",
-          "home": 2.55,
-          "draw": 3.39,
-          "away": 2.72
-        },
-        {
-          "bookmaker": "Codere",
-          "home": 2.5,
-          "draw": 3.4,
-          "away": 2.65
-        },
-        {
-          "bookmaker": "Luckia",
-          "home": 2.41,
-          "draw": 3.35,
-          "away": 2.66
-        },
-        {
-          "bookmaker": "Betfair",
-          "home": 2.46,
-          "draw": 1.2,
-          "away": 2.64
-        },
-        {
-          "bookmaker": "Caliente",
-          "home": 2.46,
-          "draw": 3.4,
-          "away": 2.72
-        },
-        {
-          "bookmaker": "Novibet",
-          "home": 2.5,
-          "draw": 3.4,
-          "away": 2.8
-        }
-      ],
-      "best_odds": {
-        "home": {
-          "odd": 2.55,
-          "bookmaker": "Pinnacle"
-        },
-        "draw": {
-          "odd": 3.4,
-          "bookmaker": "Codere"
-        },
-        "away": {
-          "odd": 2.8,
-          "bookmaker": "Novibet"
-        }
-      }
-    },
-    {
-      "teams": "colorado vs santos laguna",
-      "coverage": 6,
-      "all_odds": [
-        {
-          "bookmaker": "Pinnacle",
-          "home": 1.819,
-          "draw": 3.75,
-          "away": 4.11
-        },
-        {
-          "bookmaker": "Codere",
-          "home": 1.82,
-          "draw": 3.6,
-          "away": 4.1
-        },
-        {
-          "bookmaker": "Luckia",
-          "home": 1.813,
-          "draw": 3.6,
-          "away": 3.9
-        },
-        {
-          "bookmaker": "Betfair",
-          "home": 1.83,
-          "draw": 3.75,
-          "away": 4.1
-        },
-        {
-          "bookmaker": "Caliente",
-          "home": 1.83,
-          "draw": 3.6,
-          "away": 4.0
-        },
-        {
-          "bookmaker": "Novibet",
-          "home": 1.87,
-          "draw": 3.7,
-          "away": 4.05
-        }
-      ],
-      "best_odds": {
-        "home": {
-          "odd": 1.87,
-          "bookmaker": "Novibet"
-        },
-        "draw": {
-          "odd": 3.75,
-          "bookmaker": "Pinnacle"
-        },
-        "away": {
-          "odd": 4.11,
-          "bookmaker": "Pinnacle"
-        }
-      }
-    },
-    {
-      "teams": "cruz azul vs seattle sounders",
-      "coverage": 6,
-      "all_odds": [
-        {
-          "bookmaker": "Pinnacle",
-          "home": 2.33,
-          "draw": 3.5,
-          "away": 2.93
-        },
-        {
-          "bookmaker": "Codere",
-          "home": 2.3,
-          "draw": 3.45,
-          "away": 2.9
-        },
-        {
-          "bookmaker": "Luckia",
-          "home": 2.32,
-          "draw": 3.4,
-          "away": 2.73
-        },
-        {
-          "bookmaker": "Betfair",
-          "home": 2.28,
-          "draw": 3.65,
-          "away": 2.82
-        },
-        {
-          "bookmaker": "Caliente",
-          "home": 2.36,
-          "draw": 3.45,
-          "away": 2.8
-        },
-        {
-          "bookmaker": "Novibet",
-          "home": 2.35,
-          "draw": 3.55,
-          "away": 2.9
-        }
-      ],
-      "best_odds": {
-        "home": {
-          "odd": 2.36,
+          "odd": 1.9,
           "bookmaker": "Caliente"
         },
         "draw": {
-          "odd": 3.65,
-          "bookmaker": "Betfair"
-        },
-        "away": {
-          "odd": 2.93,
-          "bookmaker": "Pinnacle"
-        }
-      }
-    },
-    {
-      "teams": "la galaxy vs tijuana",
-      "coverage": 6,
-      "all_odds": [
-        {
-          "bookmaker": "Pinnacle",
-          "home": 2.14,
-          "draw": 4.09,
-          "away": 2.9
-        },
-        {
-          "bookmaker": "Codere",
-          "home": 2.1,
-          "draw": 3.8,
-          "away": 3.0
-        },
-        {
-          "bookmaker": "Luckia",
-          "home": 2.03,
-          "draw": 3.85,
-          "away": 2.94
-        },
-        {
-          "bookmaker": "Betfair",
-          "home": 2.14,
-          "draw": 4.2,
-          "away": 2.78
-        },
-        {
-          "bookmaker": "Caliente",
-          "home": 2.08,
-          "draw": 3.9,
-          "away": 3.0
-        },
-        {
-          "bookmaker": "Novibet",
-          "home": 2.1,
-          "draw": 4.05,
-          "away": 3.05
-        }
-      ],
-      "best_odds": {
-        "home": {
-          "odd": 2.14,
-          "bookmaker": "Pinnacle"
-        },
-        "draw": {
-          "odd": 4.2,
-          "bookmaker": "Betfair"
-        },
-        "away": {
-          "odd": 3.05,
-          "bookmaker": "Novibet"
-        }
-      }
-    },
-    {
-      "teams": "necaxa vs atlanta",
-      "coverage": 2,
-      "all_odds": [
-        {
-          "bookmaker": "Caliente",
-          "home": 3.4,
-          "draw": 3.5,
-          "away": 1.9
-        },
-        {
-          "bookmaker": "Novibet",
-          "home": 3.6,
-          "draw": 3.75,
-          "away": 1.96
-        }
-      ],
-      "best_odds": {
-        "home": {
-          "odd": 3.6,
-          "bookmaker": "Novibet"
-        },
-        "draw": {
           "odd": 3.75,
+          "bookmaker": "Caliente"
+        },
+        "away": {
+          "odd": 3.75,
+          "bookmaker": "Caliente"
+        }
+      }
+    },
+    {
+      "teams": "seattle sounders vs santos laguna",
+      "coverage": 1,
+      "all_odds": [
+        {
+          "bookmaker": "Caliente",
+          "home": 1.55,
+          "draw": 4.5,
+          "away": 5.25
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 1.55,
+          "bookmaker": "Caliente"
+        },
+        "draw": {
+          "odd": 4.5,
+          "bookmaker": "Caliente"
+        },
+        "away": {
+          "odd": 5.25,
+          "bookmaker": "Caliente"
+        }
+      }
+    },
+    {
+      "teams": "l.a. galaxy vs cruz azul",
+      "coverage": 1,
+      "all_odds": [
+        {
+          "bookmaker": "Caliente",
+          "home": 2.4,
+          "draw": 3.6,
+          "away": 2.75
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 2.4,
+          "bookmaker": "Caliente"
+        },
+        "draw": {
+          "odd": 3.6,
+          "bookmaker": "Caliente"
+        },
+        "away": {
+          "odd": 2.75,
+          "bookmaker": "Caliente"
+        }
+      }
+    },
+    {
+      "teams": "orlando city vs atlas",
+      "coverage": 1,
+      "all_odds": [
+        {
+          "bookmaker": "Novibet",
+          "home": 1.68,
+          "draw": 4.15,
+          "away": 4.65
+        }
+      ],
+      "best_odds": {
+        "home": {
+          "odd": 1.68,
+          "bookmaker": "Novibet"
+        },
+        "draw": {
+          "odd": 4.15,
           "bookmaker": "Novibet"
         },
         "away": {
-          "odd": 1.96,
+          "odd": 4.65,
           "bookmaker": "Novibet"
         }
       }
